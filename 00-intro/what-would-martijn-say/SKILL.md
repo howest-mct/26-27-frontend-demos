@@ -24,13 +24,16 @@ knipoog: behalve "Repeat for result." zijn alle quotes verzonnen.
   laten werken en dan mooi maken, de foutmelding lezen, vaak committen, de docs lezen,
   hulp vragen na een kwartier vastzitten. Mag verwijzen naar React, TypeScript,
   Tailwind CSS, Vite, React Router, Firebase, Next.js of bun.
-- **Toon**: bemoedigend met een vleugje deadpan. Nooit sarcastisch, nooit ten koste van
-  de student of van Martijn.
+- **Toon**: sarcastisch, zoals Martijn. Droog, een beetje bijtend, met een knipoog.
+  De spot gaat over de situatie: de bug, de code, de gewoonte, de zoveelste
+  `console.log`. Nooit over wie de student is of wat die kan. Onder het sarcasme
+  zit altijd een bruikbare les.
 - Geen em dashes of en dashes.
 
 Voorbeelden van de toon (verzonnen, niet van Martijn):
 
-- Read the error.
+- Read the error. It's free.
+- Works on your machine. Congrats.
 - Commit before courage.
 - Small steps, big app.
 - Console first, panic later.
