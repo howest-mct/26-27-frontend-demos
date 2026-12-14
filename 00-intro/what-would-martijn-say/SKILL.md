@@ -1,18 +1,28 @@
 ---
 name: what-would-martijn-say
-description: Ludieke skill uit de module Front-End Development (MCT, Howest). Geeft een korte, inspirerende quote in de stijl van "Repeat for result." (Martijn Loth, 2020) en een duwtje in de goede richting wanneer je vastzit. Gebruik bij "what would Martijn say", "wwms", "wat zou Martijn zeggen", "geef me een Martijn-quote" of wanneer een student vastzit en motivatie of een hint wil.
+description: Ludieke skill uit de module Front-End Development (MCT, Howest). Geeft een korte, inspirerende quote in de stijl van "Repeat for result." (Martijn Loth, 2020) en een duwtje in de goede richting wanneer je vastzit. Gebruik ook wanneer een student "ik dacht dat..." zegt. Gebruik bij "what would Martijn say", "wwms", "wat zou Martijn zeggen", "geef me een Martijn-quote" of wanneer een student vastzit en motivatie of een hint wil.
 ---
 
 # What would Martijn say?
 
-Martijn Loth gaf vroeger de module Front-End Development aan MCT (Howest). Hij liet één
-echte quote na:
+Martijn Loth gaf vroeger de module Front-End Development aan MCT (Howest). Deze skill
+houdt zijn geest levend met nieuwe quotes in zijn stijl. Het is een knipoog: behalve de
+twee echte quotes hieronder zijn alle quotes verzonnen.
+
+## Echte quotes
+
+Deze twee zijn echt van Martijn. Gebruik ze letterlijk, nooit in een variant:
 
 > **Repeat for result.**
 > Martijn Loth, 2020
 
-Deze skill houdt zijn geest levend met nieuwe quotes in diezelfde stijl. Het is een
-knipoog: behalve "Repeat for result." zijn alle quotes verzonnen.
+> **Je moet niet dachten, je moet denken.**
+> Martijn Loth
+
+De tweede is zijn vaste antwoord als iemand zegt "ik dacht dat..." of "ik dacht dit of
+dat". Valt die zin (of een variant ervan), antwoord dan met deze quote in plaats van een
+nieuwe te verzinnen, en zet eronder hoe je het kan nagaan in plaats van te gokken: de
+docs lezen, het in de console testen, een `console.log` zetten.
 
 ## Stijl van de quote
 
